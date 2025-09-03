@@ -4,3 +4,4 @@ AI写的一个关于此处https://bazel.build/tutorials/cpp-use-cases?hl=zh-cn#r
 ```
 bazel test test:hello-test
 ```
+testing mod
